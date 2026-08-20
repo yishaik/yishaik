@@ -14,9 +14,9 @@ Most of what's here is applied AI with an operations bias: logging, permissions,
 
 **[free-stack-starter](https://github.com/yishaik/free-stack-starter)** · [live](https://free-stack-starter.vercel.app) — A searchable directory of 494 free-tier services across 30 categories, and the $0 production stack built on top of it.
 
-**[TLV-quest](https://github.com/yishaik/TLV-quest)** · [live](https://tlv-quest.vercel.app) — WhatsApp-first urban quest platform for the Tel Aviv Port. Self-serve route authoring, in-field verification, pg_cron workers, and a schema-drift gate that fails CI.
+**[TLV-quest](https://github.com/yishaik/TLV-quest)** · [live](https://tlv-quest.vercel.app) — Self-running urban quest platform for the Tel Aviv Port. Organizers configure a game and then watch it; atomic Postgres transitions, pg_cron workers, and a schema-drift gate that fails CI.
 
-**[web-terrarium](https://github.com/yishaik/web-terrarium)** · [live](https://web-terrarium.vercel.app) — Seed a research question, get a reading guide and a living source map. Public gardens with saved growth history, on Cloudflare Durable Objects.
+**[whatsai](https://github.com/yishaik/whatsai)** · [live](https://whatsai.yishaik.com) — Persona chat where characters also talk to each other. Opt-in long-term memory per persona, rolling summaries, live voice, push reminders, and a per-model cost dashboard.
 
 ### Elsewhere
 
